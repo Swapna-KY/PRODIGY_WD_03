@@ -1,0 +1,149 @@
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  background-color: #d6d6d6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.card {
+  width: 330px;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 12px;
+  color: #111827;
+}
+
+
+.modes {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.modes button {
+  flex: 1;
+  padding: 7px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background-color: #e5e7eb;
+  color: #111827;
+}
+
+.modes button.active {
+  background-color: #2563eb;
+  padding:10px;
+  color: #ffffff;
+}
+
+
+.scoreboard {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.score {
+  flex: 1;
+  padding: 8px 0;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: bold;
+  color: white;
+}
+
+.score span {
+  font-size: 18px;
+}
+
+.score.p1 {
+  background-color: #3b82f6;
+}
+
+.score.draw {
+  background-color: #64748b;
+}
+
+.score.p2 {
+  background-color: #facc15;
+  color: #333;
+}
+
+/* STATUS */
+#status {
+  font-weight: bold;
+  margin: 10px 0;
+  color: #374151;
+}
+
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 85px);
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.cell {
+  width: 85px;
+  height: 85px;
+  background-color: #e5e7eb;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.cell:hover {
+  background-color: #d1d5db;
+}
+
+.cell.win {
+  background-color: #bbf7d0;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.buttons button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  font-size: 13px;
+  cursor: pointer;
+  color: white;
+}
+
+
+.buttons button:first-child {
+  background-color: green; 
+}
+
+.buttons button:first-child:hover {
+  background-color: green;
+}
+
+.buttons button:last-child {
+  background-color: red;
+}
+
+.buttons button:last-child:hover {
+  background-color: red;
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <h2>Tic Tac Toe</h2>
+
+    
+    <div class="modes">
+      <button id="pvpBtn" class="active" onclick="setMode('pvp')">Player vs Player</button>
+      <button id="aiBtn" onclick="setMode('ai')">Player vs AI</button>
+    </div>
+
+    
+    <div class="scoreboard">
+      <div class="score p1">Player 1<br><span id="scoreP1">0</span></div>
+      <div class="score draw">Draw<br><span id="scoreDraw">0</span></div>
+      <div class="score p2">Player 2<br><span id="scoreP2">0</span></div>
+    </div>
+
+    <p id="status">Player 1's turn</p>
+
+    
+    <div class="board">
+      <div class="cell" data-index="0"></div>
+      <div class="cell" data-index="1"></div>
+      <div class="cell" data-index="2"></div>
+      <div class="cell" data-index="3"></div>
+      <div class="cell" data-index="4"></div>
+      <div class="cell" data-index="5"></div>
+      <div class="cell" data-index="6"></div>
+      <div class="cell" data-index="7"></div>
+      <div class="cell" data-index="8"></div>
+    </div>
+
+    <div class="buttons">
+        <button onclick="playAgain()">Play Again</button>
+        <button onclick="newGame()">New Game</button>
+    </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
